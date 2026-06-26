@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Model Weights
+*.pt
+*.pth
+*.onnx
+
+# Dataset
+dataset/
+datasets/
+data/
+
+# YOLO Training Outputs
+runs/
+
+# Cache
+.cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+
+# Temporary Files
+*.tmp
+
+# Matplotlib
+.matplotlib/
+
+# Kaggle
+kaggle.json
